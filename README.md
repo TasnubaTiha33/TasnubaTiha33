@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Tasnuba Islam!
+# 👋 Hi, I am Tasnuba Islam!
 
 <img
   src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=750&lines=PhD+Student+%40+Duke+University;AI+for+Pediatric+Critical+Care;Clinical+AI+%7C+Foundation+Models+%7C+RAG;Building+Trustworthy+AI+for+Healthcare"
@@ -15,7 +15,7 @@
 
 ## 👩‍💻 About Me
 
-I'm a **PhD student in Electrical and Computer Engineering at Duke University** and a **Graduate Research Assistant in the Kamaleswaran Lab**, where I develop AI methods for pediatric critical care.
+I am a **PhD student in Electrical and Computer Engineering at Duke University** and a **Graduate Research Assistant in the Kamaleswaran Lab**, where I develop AI methods for pediatric critical care.
 
 My research lies at the intersection of **machine learning, clinical data, representation learning, retrieval, and foundation models**, with the goal of developing trustworthy AI systems that support real-world clinical decision-making.
 
